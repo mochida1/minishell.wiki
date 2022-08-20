@@ -1,4 +1,4 @@
-# Pipeline simplificada de execução:
+## Pipeline simplificada de execução:
 
 1. Lê o input;
 2. Divide o input em **palavras** e **operadores**, usando **quotation rules**;
