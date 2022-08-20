@@ -1,0 +1,1 @@
+(Busca e execução de comandos:gnu bash manual) [https://www.gnu.org/software/bash/manual/html_node/Command-Search-and-Execution.html#index-command-execution]
